@@ -1,0 +1,109 @@
+{
+  "id": "butter-chicken",
+  "title": "Butter Chicken (Murgh Makhani)",
+  "category": "Indija",
+  "servings": 4,
+  "photo": "https://www.recipetineats.com/tachyon/2019/01/Butter-Chicken_5.jpg",
+  "youtube": "https://www.youtube.com/embed/shwVCPAxU5E",
+  "notes": "Blagi, kremasti curry sa sjevera Indije. Tajna mekane piletine: zabatci umjesto prsa i jogurt marinada 12\u201324 h, jer mlije\u010dna kiselina i sol polako omek\u0161avaju meso. Prep: 10 min + marinada 12\u201324 h | Cook: 25 min.",
+  "ingredients": [
+    {
+      "group": "Marinada"
+    },
+    {
+      "amount": 125,
+      "unit": "g",
+      "name": "jogurt, punomasni"
+    },
+    {
+      "amount": 1,
+      "unit": "tbsp",
+      "name": "limunov sok"
+    },
+    {
+      "amount": 1,
+      "unit": "tsp",
+      "name": "kurkuma"
+    },
+    {
+      "amount": 2,
+      "unit": "tsp",
+      "name": "garam masala, mje\u0161avina za\u010dina"
+    },
+    {
+      "amount": 0.5,
+      "unit": "tsp",
+      "name": "\u010dili u prahu, ili kajenski papar"
+    },
+    {
+      "amount": 1,
+      "unit": "tsp",
+      "name": "kumin, mljeveni"
+    },
+    {
+      "amount": 1,
+      "unit": "tbsp",
+      "name": "\u0111umbir, svje\u017ee naribani"
+    },
+    {
+      "amount": 2,
+      "unit": "re\u017enja",
+      "name": "\u010de\u0161njak, zgnje\u010den"
+    },
+    {
+      "amount": 1,
+      "unit": "tsp",
+      "name": "sol"
+    },
+    {
+      "amount": 750,
+      "unit": "g",
+      "name": "pile\u0107i zabatci bez kosti, narezani na zalogaje"
+    },
+    {
+      "group": "Umak"
+    },
+    {
+      "amount": 30,
+      "unit": "g",
+      "name": "ghee, ili maslac"
+    },
+    {
+      "amount": 250,
+      "unit": "ml",
+      "name": "passata od raj\u010dice"
+    },
+    {
+      "amount": 250,
+      "unit": "ml",
+      "name": "slatko vrhnje za kuhanje"
+    },
+    {
+      "amount": 1,
+      "unit": "tbsp",
+      "name": "\u0161e\u0107er"
+    },
+    {
+      "amount": 0.25,
+      "unit": "tsp",
+      "name": "sol"
+    },
+    {
+      "group": "Za poslu\u017eivanje"
+    },
+    {
+      "name": "basmati ri\u017ea"
+    },
+    {
+      "name": "korijander, svje\u017ei"
+    }
+  ],
+  "steps": [
+    "U zdjeli pomije\u0161aj <strong>jogurt</strong>, <strong>limunov sok</strong>, <strong>kurkumu</strong>, <strong>garam masalu</strong>, <strong>\u010dili</strong>, <strong>kumin</strong>, <strong>\u0111umbir</strong>, <strong>\u010de\u0161njak</strong> i <strong>sol</strong>.",
+    "Dodaj <strong>piletinu</strong> i dobro izmije\u0161aj da svaki komad bude oblo\u017een. Pokrij i ostavi u hladnjaku 12\u201324 sata (preko no\u0107i je idealno, najmanje 3 sata, ali ne dulje od 24 sata).",
+    "30 minuta prije kuhanja izvadi <strong>piletinu</strong> iz hladnjaka, tako se kuha ravnomjernije i ostaje so\u010dna.",
+    "U velikoj tavi na jakoj vatri zagrij <strong>ghee</strong>. Vadi <strong>piletinu</strong> iz zdjele bez otresanja marinade (ostatak iz zdjele ostavi sa strane) i peci oko 3 minute dok ne pobijeli sa svih strana. Ne\u0107e puno porumeniti, to je u redu.",
+    "Dodaj <strong>passatu</strong>, <strong>vrhnje</strong>, <strong>\u0161e\u0107er</strong>, <strong>sol</strong> i ostatak marinade. Smanji na nisku vatru i kr\u010dkaj 20 minuta. Umak smije samo blago klju\u010dati jer jako kuhanje ste\u017ee meso.",
+    "Probaj i po potrebi dosoli. Pospi <strong>korijanderom</strong> i poslu\u017ei uz <strong>basmati ri\u017eu</strong> ili naan."
+  ]
+}
