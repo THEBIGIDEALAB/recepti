@@ -124,7 +124,7 @@ nav h1 { font-size: 1.4rem; font-weight: bold; cursor: pointer; display: inline-
 (function() {
   var all = [], cur = null, curSrv = 4, baseSrv = 4;
   var view = 'home', curCat = null, _fromPop = false;
-  var CAT_ORDER = ['Hrvatska','Hawaii','Japan','Kina','Peru','Portugal','Thailand','Vietnam','Germany','Brazil','USA','*Slatko i kola\u010di'];
+  var CAT_ORDER = ['Hrvatska','Hawaii','Japan','Kina','Peru','Portugal','Thailand','Vietnam','Germany','Brazil','USA','Indija','*Slatko i kola\u010di'];
 
   function $(id) { return document.getElementById(id); }
 
@@ -142,7 +142,7 @@ nav h1 { font-size: 1.4rem; font-weight: bold; cursor: pointer; display: inline-
 
     var SKIP = ['voda', 'kockice leda'];
     var FORCE_DETALJI = ['pržen luk', 'prženi luk', 'tuna iz konzerve', 'iz konzerve', 'konzervirana',
-      'bakalar', 'svinjska mast', 'temeljac', 'rakovo meso ili imitacija', 'kiseli kupus', 'kiseli krastavč'];
+      'bakalar', 'svinjska mast', 'temeljac', 'rakovo meso ili imitacija', 'kiseli kupus', 'kiseli krastavč', 'passata'];
     var FROZEN = ['smrznut', 'zamrznut', 'edamame', 'tempura'];
     var ZACINI = ['bijeli papar', 'bijelog papra', 'crni papar', 'papar,', 'sol i papar', 'sol, fina',
       'sol, po', 'soli', 'morska sol', 'sol s češnjakom', 'curry u prahu', 'cimet', 'klinčić', 'klinovi',
@@ -150,7 +150,8 @@ nav h1 { font-size: 1.4rem; font-weight: bold; cursor: pointer; display: inline-
       'slatka paprika', 'slatke mljevene paprike', 'prašak pet začina', 'sušene čili pahuljice',
       'pahuljice čilija', 'sušeni čili', 'zrna pimenta', 'zvjezdasti aniš', 'đumbir u prahu', 'bobice kleke',
       'sjemenke korijandera', 'pečeni korijander, sjemenke', 'pečeni kumin, sjemenke', 'kim,', 'kim ',
-      'petparaca', 'sjemenke celera'];
+      'petparaca', 'sjemenke celera', 'kurkuma', 'garam masala', 'čili u prahu',
+      'kajenski papar', 'kumin'];
     var PASTE = ['curry pasta', 'čili pasta', 'tamarind pasta', 'pasta od kozica', 'fermentirana pasta',
       'pasta od limunovca', 'paste od limunove trave', 'koncentrat rajčice', 'senf', 'dijon gorčica',
       'majoneza', 'spicy mayo', 'kečap', 'kečep', 'hoisin', 'umak od ostriga', 'soja umak', 'sojin umak',
@@ -170,6 +171,7 @@ nav h1 { font-size: 1.4rem; font-weight: bold; cursor: pointer; display: inline-
     return function classify(rawName) {
       var name = (rawName || '').toLowerCase();
       if (has(name, SKIP)) return null;
+      if (name.trim() === 'sol') return 'Začini';
       if (has(name, FORCE_DETALJI)) return 'Detalji';
       if (has(name, FROZEN)) return 'Smrznuto';
       if (has(name, ZACINI)) return 'Začini';
@@ -231,10 +233,11 @@ nav h1 { font-size: 1.4rem; font-weight: bold; cursor: pointer; display: inline-
       [['lovorov list', 'lovor'], 'Lovorov list'],
       [['slatka mljevena paprika', 'slatka paprika', 'slatke mljevene paprike'], 'Slatka mljevena paprika'],
       [['sjemenke korijandera', 'pečeni korijander, sjemenke'], 'Sjemenke korijandera'],
-      [['pečeni kumin, sjemenke', 'kim,', 'kim '], 'Kim (kumin)']
+      [['pečeni kumin, sjemenke', 'kumin', 'kim,', 'kim '], 'Kim (kumin)']
     ];
     return function canonicalize(rawName) {
       var name = (rawName || '').toLowerCase();
+      if (name.trim() === 'sol') return 'Sol';
       for (var i = 0; i < RULES.length; i++) {
         var keys = RULES[i][0];
         for (var j = 0; j < keys.length; j++) {
