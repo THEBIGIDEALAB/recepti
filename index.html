@@ -142,7 +142,7 @@ nav h1 { font-size: 1.4rem; font-weight: bold; cursor: pointer; display: inline-
 
     var SKIP = ['voda', 'kockice leda'];
     var FORCE_DETALJI = ['pržen luk', 'prženi luk', 'tuna iz konzerve', 'iz konzerve', 'konzervirana',
-      'bakalar', 'svinjska mast', 'temeljac', 'rakovo meso ili imitacija', 'kiseli kupus', 'kiseli krastavč', 'passata'];
+      'bakalar', 'svinjska mast', 'temeljac', 'rakovo meso ili imitacija', 'kiseli kupus', 'kiselo zelje', 'kiseli krastavč', 'passata'];
     var FROZEN = ['smrznut', 'zamrznut', 'edamame', 'tempura'];
     var ZACINI = ['bijeli papar', 'bijelog papra', 'crni papar', 'papar,', 'sol i papar', 'sol, fina',
       'sol, po', 'soli', 'morska sol', 'sol s češnjakom', 'curry u prahu', 'cimet', 'klinčić', 'klinovi',
@@ -166,7 +166,7 @@ nav h1 { font-size: 1.4rem; font-weight: bold; cursor: pointer; display: inline-
       'rikola', 'matovilac', 'zelena salata', 'lisnato povrće', 'limun', 'limeta', 'jabuka', 'mango',
       'banana', 'daikon', 'galangal', 'šalota', 'čanjaka', 'klice graha', 'kličice graha', 'gljive',
       'shiitake', 'bambusovi izdanci', 'zelena papaja', 'jalapeño', 'kelj galega', 'kineski vlasac',
-      'špinat', 'kosti', 'čili'];
+      'špinat', 'kosti', 'čili', 'buncek', 'zelje'];
 
     return function classify(rawName) {
       var name = (rawName || '').toLowerCase();
@@ -220,6 +220,7 @@ nav h1 { font-size: 1.4rem; font-weight: bold; cursor: pointer; display: inline-
       [['crvena curry pasta'], 'Crvena curry pasta iz trgovine'],
       [['zelena curry pasta'], 'Zelena curry pasta iz trgovine'],
       // ostalo
+      [['svinjska mast'], 'Svinjska mast'],
       [['maslac'], 'Maslac'],
       [['indijski oraščići'], 'Indijski oraščići'],
       [['kikiriki'], 'Kikiriki'],
