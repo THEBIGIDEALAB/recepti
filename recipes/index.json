@@ -362,14 +362,14 @@
     "title": "Bacalhau com Natas",
     "category": "Portugal",
     "servings": 4,
-    "photo": ""
+    "photo": "http://www.foodfromportugal.com/content/uploads/2013/01/portuguese-cod-cream-1.jpg"
   },
   {
     "id": "bakalar-s-pireom-lukom-i-zapecenom-majonezom",
     "title": "Bacalhau \u00e0 Z\u00e9 do Pipo",
     "category": "Portugal",
     "servings": 4,
-    "photo": ""
+    "photo": "https://www.receiteria.com.br/wp-content/uploads/bacalhau-a-ze-do-pipo-1.jpg"
   },
   {
     "id": "punjena-rakovica",
@@ -398,7 +398,7 @@
     "title": "Kao Pad Sapparod",
     "category": "Thailand",
     "servings": 4,
-    "photo": "",
+    "photo": "https://tarasmulticulturaltable.com/wp-content/uploads/2013/05/Khao-Pad-Sapparod-Thai-Pineapple-Fried-Rice-6-of-6.jpg",
     "youtube": ""
   },
   {
