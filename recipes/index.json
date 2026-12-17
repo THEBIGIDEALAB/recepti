@@ -408,5 +408,13 @@
     "servings": 4,
     "photo": "https://cdn.loveandlemons.com/wp-content/uploads/2026/03/coleslaw.jpg",
     "youtube": ""
+  },
+  {
+    "id": "butter-chicken",
+    "title": "Butter Chicken (Murgh Makhani)",
+    "category": "Indija",
+    "servings": 4,
+    "photo": "https://www.recipetineats.com/tachyon/2019/01/Butter-Chicken_5.jpg",
+    "youtube": "https://www.youtube.com/embed/shwVCPAxU5E"
   }
 ]
