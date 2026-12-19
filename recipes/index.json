@@ -480,5 +480,13 @@
     "servings": 4,
     "photo": "https://tasteasianfood.com/wp-content/uploads/2021/04/bok-choy-featured-image.jpeg",
     "youtube": ""
+  },
+  {
+    "id": "peanut-butter-chicken",
+    "title": "Peanut Butter Chicken",
+    "category": "Indija",
+    "servings": 4,
+    "photo": "",
+    "youtube": ""
   }
 ]
