@@ -448,5 +448,21 @@
     "servings": 4,
     "photo": "https://www.justonecookbook.com/wp-content/uploads/2025/02/Teriyaki-Salmon-6912-I.jpg",
     "youtube": "https://www.youtube.com/embed/FrIqFGKNVdw"
+  },
+  {
+    "id": "arroz-de-polvo",
+    "title": "Arroz de Polvo",
+    "category": "Portugal",
+    "servings": 4,
+    "photo": "https://wetravelportugal.com/wp-content/uploads/octopus-rice.jpg",
+    "youtube": ""
+  },
+  {
+    "id": "nasu-miso",
+    "title": "Nasu Miso \u2013 patlid\u017ean u miso umaku",
+    "category": "Japan",
+    "servings": 4,
+    "photo": "https://cookmorphosis.com/wp-content/uploads/2022/03/30-minute-japanese-miso-eggplant-recipe-8.jpg",
+    "youtube": ""
   }
 ]
