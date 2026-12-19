@@ -1,0 +1,54 @@
+{
+  "id": "polvo-grelhado",
+  "title": "Polvo Grelhado",
+  "category": "Portugal",
+  "servings": 4,
+  "photo": "https://coquendum.com/wp-content/uploads/2021/03/portuguese-grilled-octopus.jpg",
+  "youtube": "",
+  "notes": "Popularno portugalsko jelo: hobotnica se najprije polako dinsta u vlastitom soku dok ne omek\u0161a, a zatim se pe\u010de na \u017earu za dimljenu koricu i prelijeva umakom od per\u0161ina i \u010de\u0161njaka. Koristi \u0161to svje\u017eiji \u010de\u0161njak \u2014 ako je star (\u017eut i ljepljiv), izvadi zelenu klicu i kratko ga blan\u0161iraj. Per\u0161in neka bude plosnatog lista i potpuno suh prije sjeckanja. Priprema: 15 min | Kuhanje: 2 h 30 min",
+  "ingredients": [
+    {
+      "group": "Hobotnica"
+    },
+    {
+      "amount": 3,
+      "unit": "kg",
+      "name": "hobotnica, cijela, o\u010di\u0161\u0107ena"
+    },
+    {
+      "group": "Umak od per\u0161ina i \u010de\u0161njaka"
+    },
+    {
+      "amount": 150,
+      "unit": "ml",
+      "name": "maslinovo ulje, ekstra djevi\u010dansko"
+    },
+    {
+      "amount": 2,
+      "unit": "kom",
+      "name": "per\u0161in, gran\u010dice plosnatog lista, sitno nasjeckane"
+    },
+    {
+      "amount": 4,
+      "unit": "re\u017enja",
+      "name": "\u010de\u0161njak, pasiran ili vrlo sitno nasjeckan"
+    },
+    {
+      "group": "Za poslu\u017eivanje"
+    },
+    {
+      "name": "limun, narezan na kri\u0161ke"
+    },
+    {
+      "name": "morska sol, u listi\u0107ima"
+    },
+    {
+      "name": "crni papar, svje\u017ee mljeveni"
+    }
+  ],
+  "steps": [
+    "Kratko blan\u0161iraj <strong>hobotnicu</strong> u kipu\u0107oj vodi minutu-dvije. Prebaci je u te\u0161ku posudu s poklopcem (lijevano \u017eeljezo ili sli\u010dnu) i peci u pe\u0107nici na 120\u00b0C oko 2 sata, dok ne omek\u0161a. Hobotnica pu\u0161ta vlastiti sok i dinsta se u njemu \u2014 nemoj je kuhati u vodi jer gubi okus. Ostavi da se ohladi.",
+    "Pomije\u0161aj <strong>maslinovo ulje</strong>, <strong>per\u0161in</strong> i <strong>\u010de\u0161njak</strong> i ostavi da odstoji 30 minuta.",
+    "Peci <strong>hobotnicu</strong> na \u017earu na ugljenu ili na jako vru\u0107oj grill plo\u010di dok ne dobije zape\u010denu koricu. Slo\u017ei na tanjur, prelij umakom i pospi <strong>morskom soli</strong> i <strong>crnim paprom</strong>. Poslu\u017euj s kri\u0161kama <strong>limuna</strong>, po \u017eelji uz krumpir, masline i salatu."
+  ]
+}
