@@ -1,0 +1,77 @@
+{
+  "id": "peanut-butter-chicken",
+  "title": "Peanut Butter Chicken",
+  "category": "Indija",
+  "servings": 4,
+  "photo": "",
+  "youtube": "",
+  "notes": "Jeftino jelo s piletinom u kremastom umaku od kikirikija, kokosa i raj\u010dice. Ostaci se dobro zamrzavaju i prakti\u010dan su ru\u010dak. Priprema: 10 min | Kuhanje: 40 min",
+  "ingredients": [
+    {
+      "amount": 2,
+      "unit": "tbsp",
+      "name": "ulje od avokada"
+    },
+    {
+      "amount": 8,
+      "unit": "kom",
+      "name": "pile\u0107i zabatci, bez ko\u017ee i kostiju, narezani na komade"
+    },
+    {
+      "amount": 1,
+      "unit": "kom",
+      "name": "luk, sitno nasjeckan"
+    },
+    {
+      "amount": 3,
+      "unit": "re\u017enja",
+      "name": "\u010de\u0161njak, zgnje\u010den"
+    },
+    {
+      "amount": 2,
+      "unit": "kom",
+      "name": "crveni \u010dili, tanko narezan (bez sjemenki ako ne voli\u0161 ljuto)"
+    },
+    {
+      "amount": 2,
+      "unit": "tsp",
+      "name": "\u0111umbir, svje\u017ei, naribani"
+    },
+    {
+      "amount": 2,
+      "unit": "tbsp",
+      "name": "garam masala"
+    },
+    {
+      "amount": 100,
+      "unit": "g",
+      "name": "maslac od kikirikija, glatki"
+    },
+    {
+      "amount": 400,
+      "unit": "ml",
+      "name": "kokosovo mlijeko"
+    },
+    {
+      "amount": 400,
+      "unit": "g",
+      "name": "raj\u010dica, sjeckana, iz konzerve"
+    },
+    {
+      "amount": 1,
+      "unit": "\u0161aka",
+      "name": "korijander, svje\u017ei \u2014 pola grubo nasjeckano, pola samo listi\u0107i"
+    },
+    {
+      "name": "kikiriki, pe\u010deni, za poslu\u017eivanje"
+    },
+    {
+      "name": "ri\u017ea od cvjeta\u010de, za poslu\u017eivanje"
+    }
+  ],
+  "steps": [
+    "Zagrij 1 tbsp <strong>ulja</strong> u dubokoj tavi na srednjoj vatri. Zapeci <strong>piletinu</strong> u turama i izvadi je kad porumeni. Pirjaj <strong>luk</strong> 8 minuta dok ne omek\u0161a. Dodaj preostalu 1 tbsp <strong>ulja</strong>, <strong>\u010de\u0161njak</strong>, <strong>\u010dili</strong> i <strong>\u0111umbir</strong> i pr\u017ei 1 minutu. Dodaj <strong>garam masalu</strong> i pr\u017ei jo\u0161 1 minutu.",
+    "Umije\u0161aj <strong>maslac od kikirikija</strong>, <strong>kokosovo mlijeko</strong> i <strong>raj\u010dicu</strong> i pusti da zakuha. Vrati <strong>piletinu</strong> u tavu i dodaj nasjeckani <strong>korijander</strong>. Kuhaj 30 minuta dok se umak ne zgusne i piletina ne bude pe\u010dena.",
+    "Poslu\u017ei s preostalim listi\u0107ima <strong>korijandera</strong>, pe\u010denim <strong>kikirikijem</strong> i, po \u017eelji, <strong>ri\u017eom od cvjeta\u010de</strong>."
+  ]
+}
