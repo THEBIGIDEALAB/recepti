@@ -464,5 +464,21 @@
     "servings": 4,
     "photo": "https://cookmorphosis.com/wp-content/uploads/2022/03/30-minute-japanese-miso-eggplant-recipe-8.jpg",
     "youtube": ""
+  },
+  {
+    "id": "lagani-tart-od-limuna",
+    "title": "Lagani tart od limuna",
+    "category": "*Slatko i kola\u010di",
+    "servings": 8,
+    "photo": "https://images.production.immediate.co.uk/volatile/sites/30/2020/08/recipe-image-legacy-id-488711_11-36d7ea1.jpg?quality=90&webp=true&resize=440,400",
+    "youtube": ""
+  },
+  {
+    "id": "bok-choy-cesnjak",
+    "title": "Bok choy s \u010de\u0161njakom",
+    "category": "Kina",
+    "servings": 4,
+    "photo": "https://tasteasianfood.com/wp-content/uploads/2021/04/bok-choy-featured-image.jpeg",
+    "youtube": ""
   }
 ]
