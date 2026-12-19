@@ -424,5 +424,29 @@
     "servings": 4,
     "photo": "https://images.lecker.de/schweinehaxen-auf-apfel-rotkohl,id=95a56b06,b=lecker,w=1600,rm=sk.jpeg",
     "youtube": ""
+  },
+  {
+    "id": "polvo-grelhado",
+    "title": "Polvo Grelhado",
+    "category": "Portugal",
+    "servings": 4,
+    "photo": "https://coquendum.com/wp-content/uploads/2021/03/portuguese-grilled-octopus.jpg",
+    "youtube": ""
+  },
+  {
+    "id": "garlic-butter-razor-clams",
+    "title": "Garlic Butter Razor Clams",
+    "category": "USA",
+    "servings": 4,
+    "photo": "https://rasamalaysia.com/wp-content/uploads/2019/10/razor-clams-thumb.jpg",
+    "youtube": ""
+  },
+  {
+    "id": "teriyaki-losos",
+    "title": "Teriyaki losos",
+    "category": "Japan",
+    "servings": 4,
+    "photo": "https://www.justonecookbook.com/wp-content/uploads/2025/02/Teriyaki-Salmon-6912-I.jpg",
+    "youtube": "https://www.youtube.com/embed/FrIqFGKNVdw"
   }
 ]
